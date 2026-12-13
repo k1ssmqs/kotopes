@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Котопес — анкета тварини</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main class="wrap pet-main" id="pet-main">
+  <div class="pet-top">
+    <a href="animals.html" class="back-link">← Усі тварини</a>
+    <div class="pet-layout" id="pet-layout">
+      <div class="gallery"><div class="skeleton" style="height:460px;border-radius:28px"></div></div>
+      <div class="pet-info"><div class="skeleton" style="height:300px"></div></div>
+    </div>
+  </div>
+
+  <section class="how">
+    <h2>Як проходить знайомство</h2>
+    <div class="how-grid">
+      <div class="how-card"><div class="n">КРОК 1</div><h3>Залиште заявку</h3><p>Куратор зателефонує і поставить кілька запитань.</p></div>
+      <div class="how-card"><div class="n">КРОК 2</div><h3>Прийдіть у гості</h3><p id="step2">Погуляйте з улюбленцем і подивіться, чи виникне симпатія.</p></div>
+      <div class="how-card"><div class="n">КРОК 3</div><h3>Заберіть додому</h3><p>Підпишіть договір — і ваш друг іде до нового дому.</p></div>
+    </div>
+  </section>
+
+  <section class="others" id="others" hidden>
+    <div class="section-head" style="gap:12px"><h2>Інші улюбленці</h2><a href="animals.html" style="font-weight:800;text-decoration:none">Усі тварини →</a></div>
+    <div class="mini-grid" id="others-grid"></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/pet.js"></script>
+</body>
+</html>

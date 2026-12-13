@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Котопес — вподобані тварини</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <a href="animals.html" class="back-link">← Усі тварини</a>
+    <h1>Вподобані</h1>
+    <p style="margin:0;font-size:18px;color:#3B5034;max-width:640px">Тут зібрані тварини, яких ви позначили сердечком. Список зберігається у вашому браузері.</p>
+  </div>
+</section>
+
+<main class="section" style="padding-top:40px">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="result-count" id="count" aria-live="polite">Завантаження…</div>
+      <button type="button" class="link-btn" id="clear" style="margin:0" hidden>Очистити список</button>
+    </div>
+    <div class="pet-grid" id="pet-grid">
+      <div class="skeleton"></div><div class="skeleton"></div>
+    </div>
+    <div class="fav-empty" id="empty" hidden>
+      <span class="round-icon" id="empty-icon"></span>
+      <h2>Поки що тут порожньо</h2>
+      <p>Натисніть на сердечко на картці тварини — і вона з'явиться в цьому списку, щоб ви не загубили того, хто запав у душу.</p>
+      <a href="animals.html" class="btn btn-dark">Переглянути тварин</a>
+    </div>
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/favorites.js"></script>
+</body>
+</html>

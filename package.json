@@ -1,0 +1,14 @@
+{
+  "name": "kotopes-shelter",
+  "version": "1.0.0",
+  "description": "Котопес — сайт притулку для тварин з адмін-панеллю (курсова робота)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-db": "node server.js --reset"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT"
+}

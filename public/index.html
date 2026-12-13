@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Котопес — притулок для котів і собак</title>
+<meta name="description" content="Котопес — притулок, де собаки, коти та інші тварини чекають на люблячі родини.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="hero-badge" id="hero-badge"></span>
+      <h1>Подаруй дім тому, хто на тебе чекає</h1>
+      <p>Ми рятуємо, лікуємо та шукаємо люблячі родини для собак і котів. Обери друга серцем — а решта за нами.</p>
+      <div class="hero-actions">
+        <a href="#pets" class="btn btn-dark">Обрати друга</a>
+        <a href="help.html#volunteer" class="btn btn-outline">Стати волонтером</a>
+      </div>
+      <div class="hero-note">
+        <span class="round-icon" style="background:#F4C9D1" id="hero-heart"></span>
+        <div><b>Дім — найкращі ліки</b><span>Ваша любов допоможе комусь із наших підопічних знову довіряти людям.</span></div>
+      </div>
+    </div>
+    <div class="hero-art" id="hero-art">
+      <div class="disc" id="hero-disc"></div>
+    </div>
+  </div>
+</section>
+
+<section id="pets" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Шукають дім</div><h2 class="h2">Наші улюбленці</h2></div>
+      <a href="animals.html" class="btn btn-sage">Усі тварини</a>
+    </div>
+    <div class="chips" role="group" aria-label="Фільтр тварин" id="type-chips">
+      <button type="button" class="chip" data-type="all" aria-pressed="true">Усі</button>
+      <button type="button" class="chip" data-type="dog" aria-pressed="false">Собаки</button>
+      <button type="button" class="chip" data-type="cat" aria-pressed="false">Коти</button>
+    </div>
+    <div class="pet-grid" id="pet-grid" aria-live="polite">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </div>
+    <p class="empty" id="no-pets" hidden>У цій категорії поки нікого немає. Зазирніть трохи згодом!</p>
+    <div style="display:flex;justify-content:center"><button type="button" class="btn btn-sage" id="more-btn" style="padding:12px 26px" hidden>Показати ще</button></div>
+  </div>
+</section>
+
+<section id="adopt" class="section section-mint">
+  <div class="wrap" style="align-items:center;gap:36px">
+    <div class="center"><div class="eyebrow">Усиновлення</div><h2 class="h2" style="margin-bottom:8px">Як взяти тварину з притулку</h2><p class="lead-muted">Чотири прості кроки — і новий друг вдома</p></div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="round-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
+        <div class="n">КРОК 1</div><h3>Оберіть друга</h3><p>Перегляньте анкети тварин і оберіть того, хто вам до серця.</p>
+      </div>
+      <div class="step-card">
+        <span class="round-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/></svg></span>
+        <div class="n">КРОК 2</div><h3>Познайомтесь</h3><p>Приходьте в гості до притулку, познайомтеся з улюбленцем.</p>
+      </div>
+      <div class="step-card">
+        <span class="round-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+        <div class="n">КРОК 3</div><h3>Заповніть анкету</h3><p>Розкажіть про себе й умови, у яких житиме тварина.</p>
+      </div>
+      <div class="step-card">
+        <span class="round-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
+        <div class="n">КРОК 4</div><h3>Заберіть додому</h3><p>Підпишіть договір — і ваш друг іде до нового дому.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="help" class="section">
+  <div class="wrap">
+    <div><div class="eyebrow">Підтримка</div><h2 class="h2">Як можна допомогти</h2></div>
+    <div class="help-grid">
+      <div class="help-card">
+        <span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
+        <h3>Тимчасова сім'я</h3><p>Прихистіть тварину на кілька тижнів, поки вона шукає постійний дім.</p><a href="help.html#foster">Дізнатися більше →</a>
+      </div>
+      <div class="help-card">
+        <span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/></svg></span>
+        <h3>Волонтерство</h3><p>Вигулюйте собак, допомагайте з доглядом та фотографуйте підопічних.</p><a href="help.html#volunteer">Дізнатися більше →</a>
+      </div>
+      <div class="help-card">
+        <span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3-5-4-5-1.5S10 8 12 8zm0 0c1.5-3 5-4 5-1.5S14 8 12 8z"/></svg></span>
+        <h3>Корм та речі</h3><p>Приносьте корм, ковдри, іграшки або ліки зі списку потреб притулку.</p><a href="help.html#supplies">Дізнатися більше →</a>
+      </div>
+    </div>
+
+    <div class="donate" id="donate">
+      <div class="donate-text">
+        <div class="eyebrow" style="color:#3B5034">Пожертвування</div>
+        <h2>Кожна гривня — це корм, ліки і тепло для наших хвостиків</h2>
+        <p>Ми звітуємо про кожну витрату. Допомагайте разово або щомісяця — як вам зручно. Кошти надходять на нашу банку monobank.</p>
+      </div>
+      <form class="donate-box" id="donate-form" novalidate>
+        <div class="title">Оберіть суму</div>
+        <div class="freqs" role="group" aria-label="Як часто">
+          <button type="button" class="chip" data-freq="Одноразово" aria-pressed="true">Одноразово</button>
+          <button type="button" class="chip" data-freq="Щомісяця" aria-pressed="false">Щомісяця</button>
+        </div>
+        <div class="amounts" role="group" aria-label="Сума">
+          <button type="button" class="chip" data-amount="100" aria-pressed="false">100 ₴</button>
+          <button type="button" class="chip" data-amount="250" aria-pressed="true">250 ₴</button>
+          <button type="button" class="chip" data-amount="500" aria-pressed="false">500 ₴</button>
+          <button type="button" class="chip" data-amount="other" aria-pressed="false">Інша</button>
+        </div>
+        <label class="field" id="custom-amount" hidden>Ваша сума, ₴<input type="number" name="amount" min="10" step="10" inputmode="numeric" placeholder="Наприклад, 300"></label>
+        <p class="form-error" id="donate-error" role="alert" hidden></p>
+        <a class="btn btn-dark btn-block" id="donate-btn" href="https://send.monobank.ua/jar/5UxTZ2nNRj?a=250" target="_blank" rel="noopener noreferrer" style="padding:14px">Пожертвувати</a>
+      </form>
+      <div class="donate-box" id="donate-thanks" hidden>
+        <span class="round-icon" style="width:48px;height:48px;background:#24391F" id="thanks-icon"></span>
+        <div class="title" style="font-size:22px;font-weight:900">Дякуємо за підтримку!</div>
+        <p style="margin:0;color:#4A5E44" id="thanks-text"></p>
+        <a class="btn btn-dark btn-block" id="jar-link" href="https://send.monobank.ua/jar/5UxTZ2nNRj" target="_blank" rel="noopener noreferrer" style="padding:14px">Відкрити банку monobank</a>
+        <button type="button" class="link-btn" id="donate-again">Змінити суму</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="section section-mint contacts">
+  <div class="wrap">
+    <div class="contacts-list">
+      <div><div class="eyebrow">Контакти</div><h2 class="h2" style="margin-bottom:8px">Завітайте до нас у гості</h2><p class="lead-muted">Ми відчинені для всіх, хто хоче познайомитися з нашими підопічними.</p></div>
+      <div class="contact-row"><span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Адреса</small><b>м. Львів, вул. Драгоманова, 50</b></div></div>
+      <div class="contact-row"><span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><div><small>Телефон</small><a href="tel:+380969990296" class="contact-link">+380 96 999 02 96</a></div></div>
+      <div class="contact-row"><span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Години роботи</small><b>Щодня, 10:00–18:00</b></div></div>
+      <div class="contact-row"><span class="round-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#24391F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Пошта</small><a href="mailto:lumizu@gmail.com" class="contact-link">lumizu@gmail.com</a></div></div>
+    </div>
+    <!-- Карта Google підвантажується скриптом лише тоді, коли Google доступний;
+         інакше лишається запасна картинка з адресою (як у макеті) замість сторінки помилки -->
+    <div class="map" id="map" data-src="https://www.google.com/maps?q=%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D1%80%D0%B0%D0%B3%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%2C%2050&amp;z=16&amp;hl=uk&amp;output=embed">
+      <span class="pill">м. Львів, вул. Драгоманова, 50</span>
+      <div class="ring"><div class="dot"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div></div>
+      <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D1%80%D0%B0%D0%B3%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%2C%2050" target="_blank" rel="noopener">Прокласти маршрут ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

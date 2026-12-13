@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Котопес — як допомогти</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <a href="index.html" class="back-link">← На головну</a>
+    <h1>Як можна допомогти</h1>
+    <div class="chips" role="tablist" aria-label="Способи допомоги" id="tabs"></div>
+  </div>
+</section>
+
+<main class="wrap help-main">
+  <div class="help-content" role="tabpanel" id="panel">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <h2 id="h-title"></h2>
+      <p class="lead" id="h-lead"></p>
+    </div>
+    <div class="list-grid">
+      <div class="list-card"><h3 id="a-title"></h3><div id="a-list" style="display:flex;flex-direction:column;gap:12px"></div></div>
+      <div class="list-card"><h3 id="b-title"></h3><div id="b-list" style="display:flex;flex-direction:column;gap:12px"></div></div>
+    </div>
+    <div class="works">
+      <h3>Як це працює</h3>
+      <div class="works-grid" id="steps"></div>
+    </div>
+  </div>
+
+  <aside class="help-aside">
+    <form class="aside-form" id="help-form" novalidate>
+      <h3 id="form-title"></h3>
+      <p>Залиште контакти — ми передзвонимо й усе розкажемо.</p>
+      <label class="field">Ім'я<input type="text" name="name" autocomplete="name" placeholder="Як до вас звертатися"></label>
+      <label class="field">Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+380"></label>
+      <label class="field"><span id="select-label"></span><select name="option" id="options"></select></label>
+      <p class="form-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-dark btn-block">Надіслати заявку</button>
+    </form>
+    <div class="aside-sent" id="help-sent" role="status" hidden>
+      <span class="round-icon" id="sent-icon"></span>
+      <div style="font-size:22px;font-weight:900">Дякуємо, заявку отримано!</div>
+      <div style="font-size:15px;color:#3B5034">Ми зв'яжемося з вами найближчим часом і все розкажемо.</div>
+      <button type="button" class="link-btn" id="again">Надіслати ще одну</button>
+    </div>
+    <div class="dropoff" id="dropoff" hidden>
+      <h3>Куди привезти</h3>
+      <div><small>Адреса</small><b>м. Львів, вул. Драгоманова, 50</b></div>
+      <div><small>Коли приймаємо</small><b>Щодня, 10:00–18:00</b></div>
+      <div><small>Телефон</small><b><a href="tel:+380969990296" style="color:inherit;text-decoration:none">+380 96 999 02 96</a></b></div>
+      <a href="index.html#donate">Або пожертвувати на корм</a>
+    </div>
+    <div class="question" id="question"><div>Є запитання? Пишіть на <a href="mailto:lumizu@gmail.com" style="font-weight:800">lumizu@gmail.com</a></div></div>
+  </aside>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/help.js"></script>
+</body>
+</html>

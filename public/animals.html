@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Котопес — усі тварини</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <a href="index.html" class="back-link">← На головну</a>
+    <h1>Наші тварини</h1>
+    <div class="chips" role="group" aria-label="Вид тварини" id="type-chips">
+      <button type="button" class="chip" data-type="all" aria-pressed="true">Усі</button>
+      <button type="button" class="chip" data-type="dog" aria-pressed="false">Собаки</button>
+      <button type="button" class="chip" data-type="cat" aria-pressed="false">Коти</button>
+    </div>
+  </div>
+</section>
+
+<main class="section" style="padding-top:40px">
+  <div class="wrap">
+    <form class="filters" id="filters" role="search" onsubmit="return false">
+      <label class="field search">Пошук<input type="search" name="q" placeholder="Кличка, порода або характер"></label>
+      <label class="field">Вік<select name="age">
+        <option value="">Будь-який</option>
+        <option value="baby">Малюки (до 1 року)</option>
+        <option value="adult">Дорослі (1–7 років)</option>
+        <option value="senior">Сеньйори (7+ років)</option>
+      </select></label>
+      <label class="field">Стать<select name="sex">
+        <option value="">Будь-яка</option>
+        <option value="m">Хлопчики</option>
+        <option value="f">Дівчатка</option>
+      </select></label>
+      <label class="field">Розмір<select name="size">
+        <option value="">Будь-який</option>
+        <option value="small">Малий</option>
+        <option value="medium">Середній</option>
+        <option value="large">Великий</option>
+      </select></label>
+      <label class="check"><input type="checkbox" name="kids"> Ладнає з дітьми</label>
+      <label class="check"><input type="checkbox" name="fav"> Лише улюблені</label>
+    </form>
+    <div class="section-head">
+      <div class="result-count" id="count" aria-live="polite">Завантаження…</div>
+      <button type="button" class="link-btn" id="reset" style="margin:0">Скинути фільтри</button>
+    </div>
+    <div class="pet-grid" id="pet-grid">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </div>
+    <p class="empty" id="no-pets" hidden>За цими умовами нікого не знайшлося. Спробуйте змінити фільтри.</p>
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/common.js"></script>
+<script src="js/animals.js"></script>
+</body>
+</html>
